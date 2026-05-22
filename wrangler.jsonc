@@ -1,0 +1,31 @@
+{
+  "name": "phs-agents",
+  "compatibility_date": "2026-05-11",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "src/index.ts",
+  "ai": {
+    "binding": "AI"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "VetAssistant",
+        "class_name": "VetAssistant"
+      },
+      {
+        "name": "ChatSummaryAgent",
+        "class_name": "ChatSummaryAgent"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["VetAssistant", "ChatSummaryAgent"]
+    }
+  ],
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  }
+}
