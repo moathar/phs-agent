@@ -14,7 +14,7 @@ export class ChatSummaryAgent extends Agent<Env> {
     const messages = await (vetAgent as any).getChatMessages();
 
     const result = await generateText({
-      model: workersai("@cf/meta/llama-3.3-70b-instruct"),
+      model: workersai("@cf/qwen/qwen3-30b-a3b-fp8"),
       system: `Summarise this veterinary chat and return a JSON object with these fields:
 - petConcern: brief description of the issue
 - severity: low/medium/high
